@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset= "UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kendelyne Schmidt</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       <nav class="navbar">
+            <span class="nav-name">Kendelyne Schmidt</span>
+                <a href="#skills">Technical Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Professional Experience</a>
+                <a href="#about">About Me</a>
+                <a href="#contact">Contact</a>
+        </nav>
+
+        <header>
+        <div class="intro">
+            <img src="headshot.jpg" alt="My headshot" class="headshot">
+
+            <div class="introtext">
+                <h1>Kendelyne Schmidt</h1>
+                <h3>Computer Science Student @ The University of Michigan</h3>
+                <div class="links">
+                <a href="https://www.linkedin.com/in/kendelyneschmidt/" target="_blank" rel="noreferrer" class="link-button">LinkedIn</a>
+                <a> • </a>
+                <a href="Kendelyne_Schmidt_Resume (3).pdf" target="_blank" rel="noopener noreferrer" class="link-button">Resume</a>
+                <a> • </a>
+                <a href="https://github.com/kendelyne" target="_blank" rel="noreferrer" class="link-button">Github</a>
+                </div>
+            </div>
+        </div>
+        </header>
+
+        <section id="intro-paragraph">
+        <p>Hi! I'm a junior at the University of Michigan studying Computer
+        Science with a minor in Spanish Language, Literature, and Culture. I'm interested
+        in software engineering, problem-solving, and exploring new technologies. I'm looking
+        for internship or research opportunities where I can contribute to meaningful projects
+        while developing my skills. </p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <p><strong>Languages:</strong> C++, C, HTML, CSS, R</p>
+            <p><strong>Developer Tools:</strong> Git, GitHub, GitLab, VS Code, Linux/Unix, Valgrind</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-container">
+
+                <article class="project-card">
+                    <h4>Stock Market Simulator</h4>
+                    <p>An order matching engine that processes buy and sell orders and executes 
+                        trades by price and timestamp. Used priority queues to efficiently match orders and
+                        tracked per-stock statistics such as median match price. Computed optimal time to buy or 
+                        sell stocks to maximize profits. 
+                    </p>
+                    <div class="languages">
+                        <span class="tag">C++</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h4>Cache Simulator</h4>
+                    <p>Configurable cache (size, block size, associativity) with LRU replacement. Modeled hits, misses, and evictions across
+                        difference configurations.
+                    </p>
+                    <div class="languages">
+                        <span class="tag">C</span>
+                        <span class="tag">LC2K</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h4>Zookeeping with Graph Algorithms</h4>
+                    <p>Implemented Prim's algorithm to create an MST connecting animal cages at a zoo. Utilized a 2-opt heuristic to quickly
+                    solve a TSP cycle problem in the context of building zoo canals. Devised a branch and bound algorithm to find an optimal tour that visits all animal cages at the zoo.
+                    </p>
+                    <div class="languages">
+                        <span class="tag">C++</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h4>Pipelined Processor Simulator</h4>
+                    <p>Modeled a 5-stage pipeline with data forwarding, stalls, and branch handling. Verified output against reference results in test programs.</p>
+                    <div class="languages">
+                        <span class="tag">C</span>
+                        <span class="tag">LC2K</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h4>Personal Portfolio Website</h4>
+                    <p>Designed and built a responsive, multi-section personal portfolio website
+                        from scratch. Deployed with GitHub Pages using Git and SSH, with a live public URL.
+                    </p>
+                    <div class="languages">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">GitHub Pages</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h4>Log File Search Tool</h4>
+                    <p>Supported searches by timestamp range, category, and keyword. Used hash maps and sorted containers to speed up repeated requests.</p>
+                    <div class="languages">
+                        <span class="tag">C++</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h4>Naive Bayes Text Classifier</h4>
+                    <p>Developed a Naive Bayes machine learning text classifier that automatically predicts discussion post topics based
+                    on calculated log-probability scores and word occurrence statistics. Utilized C++ sets, maps, string streams, and file streams to parse training and testing CSV datasets to extract
+                    word frequency information.</p>
+                    <div class="languages">
+                        <span class="tag">C</span>
+                        <span class="tag">LC2K</span>
+                    </div>
+                </article>
+
+                  <article class="project-card">
+                    <h4>Euchre Card Game</h4>
+                    <p>A complete command-line Euchre game in C++ using object-oriented programming principles, including
+                    polymorphism, inheritance, abstract data types, and virtual functions. Implemented game mechanics including deck shuffling, card ranking, and trump selection. Developed AI player
+                    behavior, driver logic, and comprehensive unit tests</p>
+                    <div class="languages">
+                        <span class="tag">C++</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+        
+            <div class="experience-container">
+
+                <article class="experience-card">
+                    <h4>University of Michigan - Ann Arbor</h4>
+                    <p>Bachelor's Degree, Computer Science • <strong>Estimated Graduation: </strong>May 2028 • <strong> GPA: </strong>3.62/4.00</p>
+                    <p><strong>Relevant Coursework:</strong> Data Structures and Algorithms, Computer Organization, Object-Oriented Programming, 
+                    Linux Pragmatics, Discrete Math, Calculus I-II, Statistics and Data Analysis, Intro to Programming Concepts
+                    </p>
+                    <p>Minor in Spanish Language, Literature, and Culture</p>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-title">
+                    <h4>Technology Consultant</h4>
+                    <span class="experience-data">Jan 2026 - Present</span>
+                    </div>
+                    <h6>SOCHI @ University of Michigan</h6>
+                    <ul>
+                        <li>Worked on various project teams to complete UX research and design for clients such as the City of Ann Arbor Public Works Team and the University of Michigan School of Kinesiology</li>
+                        <li>Developing skills in user interface and form design, data management and automation, stakeholder communication,
+                        and workflow mapping using Figma </li>
+                    </ul>
+                </article>
+
+                <article class="experience-card">
+                     <div class="experience-title">
+                    <h4>Membership Services Assistant</h4>
+                    <span class="experience-data">Feb 2026 - Present</span>
+                    </div>
+                    <h6>University of Michigan - Hadley Family Recreation & Well-being Center </h6>
+                    <ul>
+                        <li>Actively monitor all patrons entering and exiting the facility, provide accurate information, oversee fitness spaces</li>
+                        <li>Conduct transactions and process registrations using Fusion software, enforce all policies and procedures, and assist
+                        patrons with locker services and check-in/out of recreation equipment</li>
+                    </ul>
+                </article>
+
+                <article class="experience-card">
+                     <div class="experience-title">
+                    <h4>Front Desk Agent - Recreation Department</h4>
+                    <span class="experience-data">Apr 2024 - Feb 2026</span>
+                    </div>
+                    <h6>Crystal Mountain Resort - Thompsonville, Michigan</h6>
+                    <ul>
+                        <li>Collaborated with team members to coordinate recreational events, addressed guest inquiries/requests, and was
+                        responsible for data entry and reservation record keeping</li>
+                        <li>Advertised activities to resort guests, handled transactions, maintained communication between departments, and
+                        safely facilitated outdoor recreational activities</li>
+                    </ul>
+                </article>
+            </div>
+                
+        </section>
+
+         <section id="about">
+            <h2>About Me</h2>
+            <p> Outside of class, I enjoy painting and drawing, seeing live music, traveling, hiking,
+                watching F1, and spending time with my friends around campus!
+            </p>
+
+            <div class="photo-grid">
+                <div class="photos">
+                <img src="IMG_9656.JPG" alt="photo of me backpacking">
+                <img src="IMG_0235.jpg" alt="photo of me looking at mountains with friends">
+                <img src="IMG_0716.jpeg" alt="photo of f1 track">
+                <img src="IMG_1946.jpeg" alt="photo of planes flying over university of michigan football game">
+                <img src="IMG_9834 2.jpg" alt="photo from a steve lacy concert">
+                </div>
+            </div>
+
+        </section>
+
+        <section id="contact">
+            <h2>Let's Connect</h2>
+            <p>CS junior open to Summer 2027 internships. Always down to collaborate or connect, say hi below! 👩🏼‍💻〽️</p>
+            <a href="https://www.linkedin.com/in/kendelyneschmidt/" target="_blank" rel="noreferrer" class="link-button">LinkedIn</a>
+            <a> • </a>
+            <a href="Kendelyne_Schmidt_Resume (3).pdf" target="_blank" rel="noopener noreferrer" class="link-button">Resume</a>
+            <a> • </a>
+            <a href="https://github.com/kendelyne" target="_blank" rel="noreferrer" class="link-button">Github</a>
+        </section>
+
+    </body>
+</html>
