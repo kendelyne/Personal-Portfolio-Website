@@ -18,6 +18,16 @@ section {
     padding: 20px 30px;
 }
 
+.email{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.email a {
+    color: #102C2E;
+    text-decoration: none;
+}
+
 h2 {
     color: #245751;
     font-size: 28px;
